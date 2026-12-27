@@ -94,7 +94,8 @@ h2{font:clamp(34px,4.6vw,58px)/1.12 var(--serif);font-weight:600;margin:0 0 18px
 .frame{position:relative;padding:clamp(14px,2vw,24px);background:linear-gradient(160deg,#1b1435,#0c0920);
   border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .frame::after{content:"";position:absolute;inset:8px;border:1px solid rgba(240,196,107,.14);border-radius:12px;pointer-events:none}
-.frame img{width:100%;border-radius:8px;background:#fff}
+.frame img{width:auto;height:auto;max-width:100%;max-height:max(320px,calc(100svh - 210px));object-fit:contain;
+  margin:0 auto;border-radius:8px;background:#fff}
 .frame figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;padding:0 4px}
 .frame figcaption b{font:600 21px var(--serif);color:var(--gold)}
 .frame figcaption span{color:var(--dim);font-size:14px;letter-spacing:.1em}
@@ -141,7 +142,7 @@ h2{font:clamp(34px,4.6vw,58px)/1.12 var(--serif);font-weight:600;margin:0 0 18px
 .about-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px);align-items:center}
 @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
 .portrait{position:relative;justify-self:center}
-.portrait img{width:min(360px,80vw);border-radius:50%;border:1px solid var(--line);
+.portrait img{width:min(360px,80vw);height:auto;border-radius:50%;border:1px solid var(--line);
   box-shadow:0 0 0 14px rgba(155,140,242,.08),0 0 0 28px rgba(240,196,107,.05),0 30px 70px rgba(0,0,0,.5)}
 .about-copy p{color:#ddd7c9;font-size:20px;margin:0 0 20px;max-width:640px}
 .about-copy .sig{color:var(--gold);font:italic 21px var(--serif)}
@@ -231,7 +232,7 @@ footer a:hover{color:var(--gold)}
         <div class="trans-copy">
           <p class="sec-kicker">From the archive</p>
           <h2>The rotation.</h2>
-          <p class="t-label">Every four hours the archive turns and a different work steps into the frame - a slow wander through all 302 pieces.</p>
+          <p class="t-label">Every four hours the archive turns and a different work steps into the frame - a slow wander through the archive.</p>
           <div class="countdown" aria-label="Time until the rotation changes">
             <div class="cd-cell"><b id="cdH">-</b><span>hours</span></div>
             <div class="cd-cell"><b id="cdM">-</b><span>minutes</span></div>
@@ -332,6 +333,10 @@ footer a:hover{color:var(--gold)}
 const ORIGIN="https://silverlenz.github.io/daily-art/";
 const FALLBACK=[{"n":232,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/4787727051720.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/4787727051720.webp","title":"Prismatic Oracle","source":null},{"n":287,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/bddf5805-0078-4353-a47b-3a0cb8438281.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/bddf5805-0078-4353-a47b-3a0cb8438281.webp","title":"Azure Threshold","source":null},{"n":239,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/4846528921730.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/4846528921730.webp","title":"Hexagram Study","source":"https://primal.net/p/nprofile1qqsqvrldzh7pcafe69knhu8lwk5l9g8uk8dyuea8l6z95t5q667h0egw4nc7y"},{"n":261,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/57434f19-8fab-426e-8320-33b8c6baf71a.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/57434f19-8fab-426e-8320-33b8c6baf71a.webp","title":"Hollow Oracle","source":null},{"n":301,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/img_7f10ac35c575.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/img_7f10ac35c575.webp","title":"Azure Nexus","source":null},{"n":98,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/1581207288800665.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/1581207288800665.webp","title":"Electric Current","source":null},{"n":95,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/1563940870527307.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/1563940870527307.webp","title":"Midnight Bloom","source":"https://primal.net/p/nprofile1qqsqvrldzh7pcafe69knhu8lwk5l9g8uk8dyuea8l6z95t5q667h0egw4nc7y"},{"n":263,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/6768d2d6-4201-4936-9fcc-90f776799884.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/6768d2d6-4201-4936-9fcc-90f776799884.webp","title":"Hollow Signal","source":null},{"n":244,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/4895899995976.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/4895899995976.webp","title":"Echoing Threshold","source":null},{"n":96,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/1565326420388752.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/1565326420388752.webp","title":"Electric Pulse","source":null},{"n":49,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10203159804256595.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10203159804256595.webp","title":"Crimson Oracle","source":null},{"n":229,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/4719948997311.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/4719948997311.webp","title":"Quantum Spiral","source":null},{"n":156,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/2990008829888.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/2990008829888.webp","title":"Reason Ascent","source":"https://primal.net/p/nprofile1qqsqvrldzh7pcafe69knhu8lwk5l9g8uk8dyuea8l6z95t5q667h0egw4nc7y"},{"n":73,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10205920849841009.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10205920849841009.webp","title":"Solar Nexus","source":null},{"n":47,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10202661341635341.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10202661341635341.webp","title":"Crimson Drift","source":null},{"n":276,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/9715189b-538f-461d-8054-d04e4f6cf4be.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/9715189b-538f-461d-8054-d04e4f6cf4be.webp","title":"Golden Signal","source":null},{"n":22,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10200980825303483.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10200980825303483.webp","title":"Velvet Bloom","source":null},{"n":203,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/4105195348854.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/4105195348854.webp","title":"Celestial Nexus","source":null},{"n":81,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10214077856961089.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10214077856961089.webp","title":"Rainbow Eye","source":"https://primal.net/p/nprofile1qqsqvrldzh7pcafe69knhu8lwk5l9g8uk8dyuea8l6z95t5q667h0egw4nc7y"},{"n":8,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10200292986387940.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10200292986387940.webp","title":"Astral Horizon","source":null},{"n":271,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/85fd885d-dc70-4960-8e82-289b482cea1f.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/85fd885d-dc70-4960-8e82-289b482cea1f.webp","title":"Hollow Spiral","source":null},{"n":33,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10201131566271913.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10201131566271913.webp","title":"Lunar Drift","source":null},{"n":31,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10201125879289742.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10201125879289742.webp","title":"Triple Vision","source":"https://primal.net/p/nprofile1qqsqvrldzh7pcafe69knhu8lwk5l9g8uk8dyuea8l6z95t5q667h0egw4nc7y"},{"n":19,"thumb":"https://silverlenz.github.io/daily-art/assets/artworks/thumbs/10200950498065321.webp","full":"https://silverlenz.github.io/daily-art/assets/artworks/full/10200950498065321.webp","title":"Velvet Drift","source":null}];
 
+/* Rotation: LEAD opens the page; SKIP pieces stay in the archive but never take the hero or the frame. */
+const LEAD=10, LEAD_SLOT=124887, SKIP=new Set([162]);
+const rotationOf=works=>works.filter(w=>!SKIP.has(w.n));
+const leadIndex=list=>Math.max(0,list.findIndex(w=>w.n===LEAD));
 const state={works:[],order:[],rendered:0,lbIndex:0};
 const BATCH=24;
 
@@ -372,8 +377,12 @@ async function loadWorks(){
 function initHero(works){
   const box=document.getElementById("heroArt");
   const seed=Math.floor(Date.now()/144e4); // changes with each 4h slot
-  const picks=[];
-  for(let i=0;i<6;i++) picks.push(works[(seed*7+i*53)%works.length]);
+  const rot=rotationOf(works);
+  const picks=[rot[leadIndex(rot)]];
+  for(let i=1;picks.length<6&&i<rot.length;i++){
+    const w=rot[(seed*7+i*53)%rot.length];
+    if(!picks.includes(w))picks.push(w);
+  }
   picks.forEach((w,i)=>{
     const im=new Image(); im.src=w.full; im.alt="";
     if(i===0)im.classList.add("on");
@@ -396,7 +405,8 @@ function initTransmission(works){
         no=document.getElementById("transNo");
   function show(){
     const slot=Math.floor(Date.now()/SLOT);
-    const w=works[slot%works.length];
+    const rot=rotationOf(works), len=rot.length;
+    const w=rot[(((slot-LEAD_SLOT+leadIndex(rot))%len)+len)%len];
     img.src=w.full;
     img.alt=w.title+" - digital artwork by Zack Covell";
     ttl.textContent=w.title;
